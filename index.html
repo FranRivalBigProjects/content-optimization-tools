@@ -1,121 +1,1164 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="PkLa_ViOo6FAHpvh8SacceMb95o9tePRdrqLNBz9X1M" />
+<meta name="robots" content="index, follow">
 
-    <!-- 🔐 Google Site Verification -->
-    <meta name="google-site-verification" content="PkLa_ViOo6FAHpvh8SacceMb95o9tePRdrqLNBz9X1M" />
+<title>CTR Tools – Free Click-Through Rate Calculator &amp; SEO CTR Tool</title>
 
-    <!-- SEO Potenciado -->
-    <title>Content Optimization Tools – CTR, Engagement & Growth Analysis</title>
+<meta name="description" content="Free CTR tools for SEO. Calculate click-through rate, benchmark your CTR vs Google averages by position, estimate organic traffic from impressions, and analyze thumbnail CTR. No login required.">
 
-    <meta name="description" content="Optimize your content performance with tools for engagement, CTR, niche profitability, upload timing, and content prediction.">
+<meta name="keywords" content="ctr tools, ctr tool, click through rate calculator, ctr calculator, seo ctr tool, organic ctr benchmark, google ctr by position, ctr rate tool, thumbnail ctr tool, content ctr analysis">
 
-    <meta name="keywords" content="
-    content optimization tools,
-    youtube ctr calculator,
-    engagement rate calculator,
-    niche profitability tool,
-    best upload time tool,
-    content performance predictor,
-    thumbnail ctr optimizer,
-    content growth tools,
-    social media optimization tools,
-    content analytics tools
-    ">
+<link rel="canonical" href="https://franrivalbigprojects.github.io/ctr-tools/">
 
-    <meta name="author" content="AI Tools Suite">
+<meta property="og:title" content="CTR Tools – Free Click-Through Rate Calculator and SEO Tool">
+<meta property="og:description" content="Calculate CTR, benchmark against Google position averages, and estimate organic traffic. Free, no login.">
+<meta property="og:type" content="website">
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Content Optimization Tools – Growth & Engagement">
-    <meta property="og:description" content="Analyze CTR, engagement, and optimize content performance.">
-    <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Estilos -->
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            background: #020617;
-            color: #e2e8f0;
-        }
-        h1 {
-            color: #f59e0b;
-        }
-        p {
-            max-width: 950px;
-            line-height: 1.6;
-        }
-        .tools {
-            margin-top: 30px;
-        }
-        .tool {
-            margin-bottom: 14px;
-            padding: 14px;
-            background: #1e293b;
-            border-radius: 10px;
-            transition: 0.2s;
-        }
-        .tool:hover {
-            background: #334155;
-        }
-        a {
-            text-decoration: none;
-            color: #22c55e;
-            font-weight: bold;
-            font-size: 15px;
-        }
-        small {
-            display: block;
-            margin-top: 5px;
-            color: #94a3b8;
-        }
-    </style>
+<style>
+:root {
+  --bg: #05080e;
+  --surface: #080d18;
+  --surface2: #0d1322;
+  --border: #111b2c;
+  --border2: #182840;
+  --ctr: #f59e0b;
+  --ctr-dim: rgba(245,158,11,0.12);
+  --ctr-dim2: rgba(245,158,11,0.05);
+  --ctr-glow: rgba(245,158,11,0.2);
+  --green: #22c55e;
+  --green-dim: rgba(34,197,94,0.1);
+  --green-dim2: rgba(34,197,94,0.05);
+  --blue: #60a5fa;
+  --blue-dim: rgba(96,165,250,0.08);
+  --red: #f87171;
+  --red-dim: rgba(248,113,113,0.08);
+  --purple: #a78bfa;
+  --purple-dim: rgba(167,139,250,0.08);
+  --text: #b8cce0;
+  --text-muted: #3a5570;
+  --text-dim: #0f1e30;
+  --mono: 'JetBrains Mono', monospace;
+  --sans: 'Inter', sans-serif;
+  --r: 8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 44px 44px;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+header {
+  border-bottom: 1px solid var(--border2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(5,8,14,0.96);
+  backdrop-filter: blur(12px);
+}
+
+.header-inner {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.logo-pill {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ctr);
+  background: var(--ctr-dim2);
+  border: 1px solid rgba(245,158,11,0.3);
+  border-radius: 3px;
+  padding: 3px 9px;
+}
+
+.logo-text {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.logo-text strong { color: var(--ctr); font-weight: 500; }
+
+.wrapper {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  position: relative;
+  z-index: 1;
+}
+
+/* HERO */
+.hero {
+  padding: 48px 0 34px;
+  border-bottom: 1px solid var(--border2);
+  margin-bottom: 28px;
+}
+
+.hero-eyebrow {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ctr);
+  margin-bottom: 14px;
+  opacity: 0.8;
+}
+
+h1 {
+  font-size: clamp(22px, 3.2vw, 30px);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1 em { font-style: normal; color: var(--ctr); }
+
+.hero-sub {
+  font-size: 15px;
+  color: var(--text-muted);
+  max-width: 600px;
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+
+.hero-sub strong { color: var(--text); }
+
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.pill {
+  font-family: var(--mono);
+  font-size: 10px;
+  padding: 3px 9px;
+  border-radius: 3px;
+  border: 1px solid;
+}
+
+.pill-ctr { color: var(--ctr); background: var(--ctr-dim2); border-color: rgba(245,158,11,0.3); }
+.pill-dim { color: var(--text-muted); border-color: var(--border2); }
+
+/* TOOL TABS */
+.tool-shell {
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: var(--r);
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.tool-topbar {
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border2);
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.topbar-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tool-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border2);
+  background: var(--surface2);
+}
+
+.ttab {
+  padding: 9px 20px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.15s;
+  letter-spacing: 0.02em;
+}
+
+.ttab.active { color: var(--ctr); border-bottom-color: var(--ctr); }
+.ttab:hover:not(.active) { color: var(--text); }
+
+.tab-panel { display: none; padding: 20px; }
+.tab-panel.active { display: block; }
+
+/* FORM ELEMENTS */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.field { display: flex; flex-direction: column; gap: 5px; }
+
+.field-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.field-hint {
+  font-size: 11px;
+  color: var(--text-dim);
+  font-family: var(--mono);
+  margin-top: -2px;
+}
+
+.ctr-input, .ctr-select {
+  background: var(--bg);
+  border: 1px solid var(--border2);
+  border-radius: 4px;
+  padding: 9px 11px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text);
+  width: 100%;
+  -webkit-appearance: none;
+  transition: border-color 0.2s;
+}
+
+.ctr-input:focus, .ctr-select:focus {
+  outline: none;
+  border-color: rgba(245,158,11,0.35);
+}
+
+.ctr-select option { background: #0d1322; }
+
+/* Action bar */
+.action-bar {
+  padding: 12px 18px;
+  background: var(--surface2);
+  border-top: 1px solid var(--border2);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.btn-calc {
+  padding: 10px 26px;
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--ctr);
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: opacity 0.15s, box-shadow 0.15s;
+  box-shadow: 0 0 18px var(--ctr-glow);
+}
+
+.btn-calc:hover { opacity: 0.87; box-shadow: 0 0 26px rgba(245,158,11,0.38); }
+
+.btn-sm {
+  font-family: var(--mono);
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 1px solid;
+  transition: opacity 0.15s;
+  background: transparent;
+}
+
+.btn-sm:hover { opacity: 0.75; }
+.btn-ghost { color: var(--text-muted); border-color: var(--border2); }
+.btn-ctr   { color: var(--ctr); border-color: rgba(245,158,11,0.25); background: var(--ctr-dim2); }
+
+/* RESULTS */
+.results-wrap { display: none; margin-top: 18px; }
+
+.result-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.res-card {
+  background: var(--surface2);
+  border: 1px solid var(--border2);
+  border-radius: var(--r);
+  padding: 14px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.res-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+}
+
+.rc-ctr::before    { background: var(--ctr); }
+.rc-green::before  { background: var(--green); }
+.rc-blue::before   { background: var(--blue); }
+.rc-purple::before { background: var(--purple); }
+
+.rc-val { font-family: var(--mono); font-size: 22px; font-weight: 600; line-height: 1; margin-bottom: 4px; display: block; }
+.rc-lbl { font-family: var(--mono); font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* CTR Meter */
+.ctr-meter {
+  background: var(--bg);
+  border: 1px solid var(--border2);
+  border-radius: var(--r);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.meter-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.meter-bar {
+  height: 8px;
+  background: var(--border2);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 6px;
+  position: relative;
+}
+
+.meter-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.8s ease;
+  position: relative;
+}
+
+.meter-benchmark {
+  position: absolute;
+  top: -2px;
+  height: 12px;
+  width: 2px;
+  background: rgba(255,255,255,0.5);
+}
+
+.meter-labels {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-dim);
+}
+
+/* Benchmark table */
+.bench-table {
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: var(--r);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.bt-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 1fr 1fr;
+  border-bottom: 1px solid var(--border2);
+}
+
+.bt-row:last-child { border-bottom: none; }
+.bt-row.bt-head { background: var(--surface2); }
+.bt-row.bt-active { background: var(--ctr-dim2); }
+
+.bt-cell {
+  padding: 8px 12px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  border-right: 1px solid var(--border2);
+  display: flex;
+  align-items: center;
+}
+
+.bt-cell:last-child { border-right: none; }
+.bt-head .bt-cell { font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.06em; }
+.bt-row.bt-active .bt-cell { color: var(--ctr); }
+
+.ctr-badge {
+  font-family: var(--mono);
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 3px;
+  border: 1px solid;
+}
+
+.cb-high   { color: var(--green);  background: var(--green-dim2);  border-color: rgba(34,197,94,0.25); }
+.cb-med    { color: var(--ctr);    background: var(--ctr-dim2);    border-color: rgba(245,158,11,0.25); }
+.cb-low    { color: var(--red);    background: var(--red-dim);     border-color: rgba(248,113,113,0.2); }
+.cb-you    { color: var(--purple); background: var(--purple-dim);  border-color: rgba(167,139,250,0.25); }
+
+/* SECTION */
+hr.divider { border: none; border-top: 1px solid var(--border2); margin: 50px 0; }
+.content-section { margin-bottom: 50px; }
+
+.sec-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.sec-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ctr);
+  white-space: nowrap;
+  opacity: 0.7;
+}
+
+.sec-rule { flex: 1; height: 1px; background: var(--border2); }
+
+p { font-size: 14px; color: var(--text-muted); line-height: 1.8; margin-bottom: 10px; }
+p strong { color: var(--text); }
+
+code {
+  font-family: var(--mono);
+  font-size: 12px;
+  background: var(--surface2);
+  color: var(--ctr);
+  padding: 2px 7px;
+  border-radius: 3px;
+  border: 1px solid var(--border2);
+}
+
+.dense-block {
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: var(--r);
+  padding: 22px;
+  margin-top: 14px;
+}
+
+.dense-block p { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--border2); }
+.dense-block p:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+
+.faq-list {
+  margin-top: 14px;
+  border: 1px solid var(--border2);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+
+.faq-item { border-bottom: 1px solid var(--border2); }
+.faq-item:last-child { border-bottom: none; }
+
+.faq-q {
+  width: 100%;
+  text-align: left;
+  background: var(--surface);
+  border: none;
+  padding: 13px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  font-family: var(--sans);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  transition: background 0.15s;
+}
+
+.faq-q:hover { background: var(--ctr-dim2); }
+.faq-arrow { font-family: var(--mono); font-size: 11px; color: var(--text-dim); transition: transform 0.2s; flex-shrink: 0; }
+.faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+.faq-a {
+  display: none;
+  padding: 0 18px 13px;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.75;
+  border-top: 1px solid var(--border2);
+  background: var(--bg);
+}
+
+.faq-item.open .faq-a { display: block; }
+.faq-a code { color: var(--ctr); background: var(--ctr-dim2); }
+
+.subtools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.stl {
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: var(--r);
+  padding: 12px 14px;
+  text-decoration: none;
+  display: block;
+  transition: border-color 0.15s;
+}
+
+.stl:hover { border-color: rgba(245,158,11,0.3); }
+.stl-eye  { font-family: var(--mono); font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 4px; }
+.stl-name { font-family: var(--mono); font-size: 12px; color: var(--ctr); font-weight: 500; }
+
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 50px; }
+
+.tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: 100px;
+  padding: 4px 12px;
+  cursor: default;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.tag:hover { color: var(--ctr); border-color: rgba(245,158,11,0.3); }
+
+footer { border-top: 1px solid var(--border2); padding: 20px 0; position: relative; z-index: 1; }
+
+.footer-inner {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+footer p { font-family: var(--mono); font-size: 11px; color: var(--text-dim); margin: 0; }
+
+@media (max-width: 680px) {
+  .form-grid    { grid-template-columns: 1fr 1fr; }
+  .result-cards { grid-template-columns: 1fr 1fr; }
+  .bt-row       { grid-template-columns: 70px 1fr 1fr 1fr; font-size: 10px; }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CTR Tools",
+  "applicationCategory": "WebApplication",
+  "operatingSystem": "Web",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Free CTR tools for SEO. Calculate click-through rate from clicks and impressions, benchmark your CTR against Google average CTR by position, estimate organic traffic, and analyze content CTR performance.",
+  "featureList": "CTR calculator, CTR benchmark by position, organic traffic estimator, CTR vs Google average comparison, thumbnail CTR tool, content engagement calculator"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is CTR in SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CTR (Click-Through Rate) in SEO is the percentage of people who click your result after seeing it in search. Formula: CTR = (Clicks / Impressions) × 100. A page that gets 100 impressions and 3 clicks has a 3% CTR. Google Search Console reports CTR per query and page. Higher CTR means your title and meta description are compelling relative to your position."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good CTR for SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Average Google organic CTR by position: Position 1 ~28-31%, Position 2 ~15%, Position 3 ~11%, Position 4 ~8%, Position 5 ~7%, Positions 6-10 average 3-5%. CTR drops sharply after position 3. A CTR above average for your position indicates a strong title and meta description. Below average suggests optimization opportunities."
+      }
+    }
+  ]
+}
+</script>
+
 </head>
+
 <body>
 
-    <h1>Content Optimization Tools</h1>
+<header>
+  <div class="header-inner">
+    <span class="logo-pill">CTR</span>
+    <span class="logo-text"><strong>ctr</strong>-tools &middot; click-through rate</span>
+  </div>
+</header>
 
-    <p>
-        Improve your content performance with advanced tools designed for creators,
-        marketers, and growth specialists. Analyze engagement, CTR, niche profitability,
-        and optimize upload timing to maximize reach and visibility.
+<div class="wrapper">
+
+  <section class="hero">
+    <p class="hero-eyebrow">// Free SEO CTR Tool</p>
+    <h1><em>CTR Tools</em> — Click-Through Rate<br>Calculator &amp; Benchmark</h1>
+    <p class="hero-sub">
+      Calculate your <strong>click-through rate</strong>, compare against Google position benchmarks, estimate organic traffic, and find CTR optimization opportunities.
     </p>
-
-    <p>
-        These tools help you make data-driven decisions, increase audience engagement,
-        and grow faster across platforms like YouTube, blogs, and social media.
-    </p>
-
-    <div class="tools">
-
-        <div class="tool">
-            <a href="content-predictor/">Content Performance Predictor</a>
-            <small>Predict how content will perform before publishing.</small>
-        </div>
-
-        <div class="tool">
-            <a href="engagement-calculator/">Engagement Calculator</a>
-            <small>Calculate engagement rates across platforms.</small>
-        </div>
-
-        <div class="tool">
-            <a href="niche-profitability/">Niche Profitability Tool</a>
-            <small>Analyze niche demand and monetization potential.</small>
-        </div>
-
-        <div class="tool">
-            <a href="thumbnail-ctr/">Thumbnail CTR Tool</a>
-            <small>Analyze and improve click-through rate.</small>
-        </div>
-
-        <div class="tool">
-            <a href="upload-time/">Best Upload Time Tool</a>
-            <small>Find optimal publishing times for maximum reach.</small>
-        </div>
-
+    <div class="pill-row">
+      <span class="pill pill-ctr">CTR Calculator</span>
+      <span class="pill pill-ctr">Position Benchmark</span>
+      <span class="pill pill-dim">Traffic Estimator</span>
+      <span class="pill pill-dim">Free · No login</span>
     </div>
+  </section>
+
+  <!-- TOOL -->
+
+  <div class="tool-shell">
+    <div class="tool-topbar">
+      <span class="topbar-label">// CTR Tool Suite</span>
+      <div style="display:flex;gap:8px;">
+        <button class="btn-sm btn-ctr" onclick="loadSample()">Load Sample</button>
+        <button class="btn-sm btn-ghost" onclick="resetAll()">Clear</button>
+      </div>
+    </div>
+
+
+<div class="tool-tabs">
+  <button class="ttab active" id="ttab-ctr" onclick="switchTab('ctr')">CTR Calculator</button>
+  <button class="ttab" id="ttab-bench" onclick="switchTab('bench')">Position Benchmark</button>
+  <button class="ttab" id="ttab-traffic" onclick="switchTab('traffic')">Traffic Estimator</button>
+</div>
+
+<!-- CTR CALCULATOR TAB -->
+<div class="tab-panel active" id="tpanel-ctr">
+  <div class="form-grid">
+    <div class="field">
+      <label class="field-label">Clicks</label>
+      <p class="field-hint">Total clicks from GSC</p>
+      <input class="ctr-input" type="number" id="clicks" placeholder="320" min="0">
+    </div>
+    <div class="field">
+      <label class="field-label">Impressions</label>
+      <p class="field-hint">Total impressions from GSC</p>
+      <input class="ctr-input" type="number" id="impressions" placeholder="8500" min="0">
+    </div>
+    <div class="field">
+      <label class="field-label">Average Position</label>
+      <p class="field-hint">Average rank in search results</p>
+      <input class="ctr-input" type="number" id="avgPosition" placeholder="4.2" min="1" max="100" step="0.1">
+    </div>
+  </div>
+</div>
+
+<!-- BENCHMARK TAB -->
+<div class="tab-panel" id="tpanel-bench">
+  <div class="form-grid">
+    <div class="field">
+      <label class="field-label">Your Google Position</label>
+      <p class="field-hint">Avg position from Search Console</p>
+      <select class="ctr-select" id="benchPosition">
+        <option value="1">Position 1</option>
+        <option value="2">Position 2</option>
+        <option value="3" selected>Position 3</option>
+        <option value="4">Position 4</option>
+        <option value="5">Position 5</option>
+        <option value="6">Position 6</option>
+        <option value="7">Position 7</option>
+        <option value="8">Position 8</option>
+        <option value="9">Position 9</option>
+        <option value="10">Position 10</option>
+      </select>
+    </div>
+    <div class="field">
+      <label class="field-label">Your CTR (%)</label>
+      <p class="field-hint">Current CTR from Search Console</p>
+      <input class="ctr-input" type="number" id="yourCtr" placeholder="8.5" min="0" max="100" step="0.1">
+    </div>
+    <div class="field">
+      <label class="field-label">Content Type</label>
+      <p class="field-hint">Affects expected CTR range</p>
+      <select class="ctr-select" id="contentType">
+        <option value="general">General / Informational</option>
+        <option value="branded">Branded query</option>
+        <option value="commercial">Commercial / Product</option>
+        <option value="local">Local search</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- TRAFFIC TAB -->
+<div class="tab-panel" id="tpanel-traffic">
+  <div class="form-grid">
+    <div class="field">
+      <label class="field-label">Monthly Search Volume</label>
+      <p class="field-hint">Keyword monthly searches</p>
+      <input class="ctr-input" type="number" id="searchVolume" placeholder="5000" min="0">
+    </div>
+    <div class="field">
+      <label class="field-label">Your Position</label>
+      <p class="field-hint">Current or target position</p>
+      <input class="ctr-input" type="number" id="trafficPosition" placeholder="3" min="1" max="100" step="0.1">
+    </div>
+    <div class="field">
+      <label class="field-label">CTR Override (%)</label>
+      <p class="field-hint">Leave blank to use position avg</p>
+      <input class="ctr-input" type="number" id="ctrOverride" placeholder="optional" min="0" max="100" step="0.1">
+    </div>
+  </div>
+</div>
+
+<div class="action-bar">
+  <button class="btn-calc" onclick="runCalc()">Calculate CTR</button>
+  <button class="btn-sm btn-ghost" onclick="resetAll()">Reset</button>
+</div>
+
+
+  </div>
+
+  <!-- RESULTS -->
+
+  <div class="results-wrap" id="resultsWrap">
+    <div class="result-cards" id="resultCards"></div>
+    <div class="ctr-meter" id="ctrMeter" style="display:none;"></div>
+    <div class="bench-table" id="benchTable" style="display:none;"></div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- GUIDE -->
+
+  <section class="content-section">
+    <div class="sec-head">
+      <span class="sec-label">CTR benchmarks by Google position</span>
+      <span class="sec-rule"></span>
+    </div>
+    <p>Understanding average CTR by position helps identify where your pages are over- or under-performing. A page in position 3 with a 3% CTR has a significant opportunity — the average is ~11%.</p>
+    <div class="dense-block">
+      <p><strong>Why CTR varies by position</strong><br>
+      CTR drops sharply after the top 3 results — position 1 captures roughly 4-5x more clicks than position 5. Featured snippets, ads, and rich results above organic results reduce CTR for position 1 pages. Branded queries have higher CTR at all positions. Local and navigational queries often have extremely high CTR for position 1.</p>
+      <p><strong>How to improve your CTR without changing rankings</strong><br>
+      Optimize your title tag — use numbers, power words, and match search intent. Write a compelling meta description that acts as ad copy (not just a summary). Use schema markup to get rich results (reviews, FAQs, breadcrumbs) which increase result size. Add the year to titles for freshness signals. Use brackets or parentheses: <code>[Guide]</code>, <code>(2025)</code>, <code>[Free Tool]</code>.</p>
+      <p><strong>CTR as a ranking signal</strong><br>
+      Google uses click data as an indirect quality signal. Pages with above-average CTR for their position may receive a small ranking boost over time. Below-average CTR at high positions can lead to gradual demotion. This is why optimizing CTR at positions 1-5 is high-leverage — you protect the ranking while getting more traffic.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+
+  <section class="content-section">
+    <div class="sec-head">
+      <span class="sec-label">FAQ — CTR tools</span>
+      <span class="sec-rule"></span>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What is CTR in SEO?<span class="faq-arrow">&#9660;</span></button>
+        <div class="faq-a">CTR (Click-Through Rate) is the percentage of search impressions that result in a click. Formula: <code>CTR = (Clicks / Impressions) × 100</code>. A page that appears 1,000 times and gets 30 clicks has a 3% CTR. Google Search Console reports CTR per query, page, country, and device. CTR measures how compelling your title and meta description are to searchers.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What is a good CTR for SEO by position?<span class="faq-arrow">&#9660;</span></button>
+        <div class="faq-a">Industry average organic CTR by Google position: Position 1: ~28-31%. Position 2: ~15%. Position 3: ~11%. Position 4: ~8%. Position 5: ~7%. Positions 6-10: 3-5%. These are averages — branded queries have higher CTR, non-branded informational queries lower. Featured snippets reduce position 1 CTR. Compare your CTR to these benchmarks using the tool above.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How do CTR tools help SEO?<span class="faq-arrow">&#9660;</span></button>
+        <div class="faq-a">CTR tools help identify pages where your click rate is below average for the position — these are your optimization opportunities. By improving title tags and meta descriptions on pages with below-average CTR, you can increase organic traffic without improving rankings. CTR tools also help estimate traffic from keyword volumes and project the traffic gain from moving up one position.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How do I calculate CTR?<span class="faq-arrow">&#9660;</span></button>
+        <div class="faq-a">CTR = (Clicks ÷ Impressions) × 100. Example: 450 clicks and 9,000 impressions = 5% CTR. You can find clicks and impressions in Google Search Console under Performance. Use the calculator in the tool above. For content CTR (email, social), the same formula applies — clicks divided by total recipients or views, multiplied by 100.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBTOOLS -->
+
+  <section class="content-section">
+    <div class="sec-head">
+      <span class="sec-label">More tools</span>
+      <span class="sec-rule"></span>
+    </div>
+    <div class="subtools-grid">
+      <a href="thumbnail-ctr/" class="stl"><p class="stl-eye">visual //</p><span class="stl-name">Thumbnail CTR Tool</span></a>
+      <a href="engagement-calculator/" class="stl"><p class="stl-eye">metrics //</p><span class="stl-name">Engagement Calculator</span></a>
+      <a href="content-predictor/" class="stl"><p class="stl-eye">predict //</p><span class="stl-name">Content Predictor</span></a>
+      <a href="niche-profitability/" class="stl"><p class="stl-eye">niche //</p><span class="stl-name">Niche Profitability</span></a>
+      <a href="upload-time/" class="stl"><p class="stl-eye">timing //</p><span class="stl-name">Best Upload Time</span></a>
+    </div>
+  </section>
+
+  <div class="tag-cloud">
+    <span class="tag">ctr tools</span>
+    <span class="tag">ctr tool</span>
+    <span class="tag">click through rate calculator</span>
+    <span class="tag">seo ctr tool</span>
+    <span class="tag">organic ctr benchmark</span>
+    <span class="tag">google ctr by position</span>
+    <span class="tag">ctr calculator free</span>
+    <span class="tag">content ctr analysis</span>
+    <span class="tag">thumbnail ctr optimizer</span>
+    <span class="tag">ctr optimization tool</span>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>ctr-tools &middot; click-through rate calculator &middot; free &middot; no login</p>
+    <p>seo &middot; position benchmark &middot; traffic estimator</p>
+  </div>
+</footer>
+
+<script>
+// ─── BENCHMARKS ───
+var CTR_BENCH = {
+  general:    [31, 15, 11, 8, 7, 5.5, 4.5, 3.5, 3, 2.5],
+  branded:    [55, 25, 15, 10, 8, 6, 5, 4, 3.5, 3],
+  commercial: [20, 10, 7, 5.5, 4.5, 3.5, 3, 2.5, 2, 1.8],
+  local:      [40, 18, 12, 9, 7, 5, 4, 3.5, 3, 2.5]
+};
+
+var activeTab = 'ctr';
+
+function switchTab(id) {
+  activeTab = id;
+  document.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
+  document.querySelectorAll('.ttab').forEach(function(b) { b.classList.remove('active'); });
+  document.getElementById('tpanel-' + id).classList.add('active');
+  document.getElementById('ttab-' + id).classList.add('active');
+  hideResults();
+}
+
+function hideResults() {
+  document.getElementById('resultsWrap').style.display = 'none';
+}
+
+function fmt(n, dec) {
+  return n.toFixed(dec !== undefined ? dec : 2);
+}
+
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+function makeCard(cls, label, val, color) {
+  var c = el('div', 'res-card rc-' + cls);
+  var v = el('span', 'rc-val', val);
+  v.style.color = color;
+  var l = el('span', 'rc-lbl', label);
+  c.appendChild(v);
+  c.appendChild(l);
+  return c;
+}
+
+// ─── CTR CALCULATOR ───
+function calcCtr() {
+  var clicks      = parseFloat(document.getElementById('clicks').value) || 0;
+  var impressions = parseFloat(document.getElementById('impressions').value) || 0;
+  var position    = parseFloat(document.getElementById('avgPosition').value) || 0;
+
+  if (impressions === 0) {
+    alert('Enter impressions to calculate CTR.');
+    return;
+  }
+
+  var ctr         = (clicks / impressions) * 100;
+  var posIdx      = Math.min(Math.round(position) - 1, 9);
+  var benchmark   = CTR_BENCH.general[Math.max(0, posIdx)] || 2.5;
+  var delta       = ctr - benchmark;
+  var deltaStr    = (delta >= 0 ? '+' : '') + fmt(delta) + '%';
+  var trafficGain = Math.round(impressions * (benchmark - ctr) / 100);
+
+  var cards = document.getElementById('resultCards');
+  cards.innerHTML = '';
+  cards.appendChild(makeCard('ctr',    'Your CTR',          fmt(ctr) + '%',        'var(--ctr)'));
+  cards.appendChild(makeCard('blue',   'Benchmark (pos ' + Math.round(position) + ')', fmt(benchmark) + '%', 'var(--blue)'));
+  cards.appendChild(makeCard(delta >= 0 ? 'green' : 'purple', 'vs Benchmark', deltaStr, delta >= 0 ? 'var(--green)' : 'var(--red)'));
+  cards.appendChild(makeCard('green',  'Clicks',             clicks.toLocaleString(), 'var(--text)'));
+
+  // Meter
+  var meter = document.getElementById('ctrMeter');
+  meter.innerHTML = '';
+  meter.style.display = 'block';
+
+  var mHead = el('div', 'meter-head');
+  var mLabel = el('span', null, 'CTR vs Position Benchmark');
+  var mVal = el('span', null, fmt(ctr) + '% (you) vs ' + fmt(benchmark) + '% (benchmark)');
+  mVal.style.color = delta >= 0 ? 'var(--green)' : 'var(--red)';
+  mHead.appendChild(mLabel);
+  mHead.appendChild(mVal);
+
+  var maxVal = Math.max(ctr, benchmark, 35);
+  var barWrap = el('div', 'meter-bar');
+  var fill = el('div', 'meter-fill');
+  fill.style.width = (ctr / maxVal * 100) + '%';
+  fill.style.background = delta >= 0 ? 'var(--green)' : 'var(--red)';
+
+  var benchMark = el('div', 'meter-benchmark');
+  benchMark.style.left = (benchmark / maxVal * 100) + '%';
+  barWrap.appendChild(fill);
+  barWrap.appendChild(benchMark);
+
+  var mLabels = el('div', 'meter-labels');
+  var ml1 = el('span', null, '0%');
+  var ml2 = el('span', null, fmt(maxVal) + '%');
+  mLabels.appendChild(ml1);
+  mLabels.appendChild(ml2);
+
+  var tip = el('div', null);
+  tip.style.fontFamily = 'var(--mono)';
+  tip.style.fontSize = '11px';
+  tip.style.color = 'var(--text-muted)';
+  tip.style.marginTop = '8px';
+  if (delta >= 0) {
+    tip.textContent = '\u2713 Above average CTR for position ' + Math.round(position) + '. Good title and meta description.';
+    tip.style.color = 'var(--green)';
+  } else {
+    var potential = Math.round(impressions * (benchmark / 100));
+    tip.textContent = '\u25b8 Improving to benchmark CTR could add ~' + Math.abs(trafficGain) + ' clicks/period. Optimize title and meta description.';
+    tip.style.color = 'var(--ctr)';
+  }
+
+  meter.appendChild(mHead);
+  meter.appendChild(barWrap);
+  meter.appendChild(mLabels);
+  meter.appendChild(tip);
+
+  showResults();
+}
+
+// ─── BENCHMARK TAB ───
+function calcBench() {
+  var position    = parseInt(document.getElementById('benchPosition').value) || 3;
+  var yourCtr     = parseFloat(document.getElementById('yourCtr').value);
+  var contentType = document.getElementById('contentType').value;
+  var bench       = CTR_BENCH[contentType] || CTR_BENCH.general;
+
+  var table = document.getElementById('benchTable');
+  table.innerHTML = '';
+  table.style.display = 'block';
+
+  var hRow = el('div', 'bt-row bt-head');
+  ['Position', 'Avg CTR', 'Range', 'vs Yours'].forEach(function(h) {
+    var c = el('div', 'bt-cell', h);
+    hRow.appendChild(c);
+  });
+  table.appendChild(hRow);
+
+  for (var i = 0; i < 10; i++) {
+    var pos = i + 1;
+    var avg = bench[i];
+    var low = (avg * 0.7).toFixed(1);
+    var high = (avg * 1.35).toFixed(1);
+    var isActive = pos === position;
+
+    var row = el('div', 'bt-row' + (isActive ? ' bt-active' : ''));
+
+    var posCell = el('div', 'bt-cell', '#' + pos);
+    var avgCell = el('div', 'bt-cell');
+    var badge = el('span', 'ctr-badge ' + (avg >= 15 ? 'cb-high' : avg >= 7 ? 'cb-med' : 'cb-low'), avg.toFixed(1) + '%');
+    avgCell.appendChild(badge);
+
+    var rangeCell = el('div', 'bt-cell', low + '% – ' + high + '%');
+
+    var vsCell = el('div', 'bt-cell');
+    if (isActive && !isNaN(yourCtr)) {
+      var diff = yourCtr - avg;
+      var diffBadge = el('span', 'ctr-badge cb-you', (diff >= 0 ? '+' : '') + diff.toFixed(1) + '%');
+      vsCell.appendChild(diffBadge);
+    } else if (isActive) {
+      vsCell.textContent = '\u2190 your position';
+      vsCell.style.color = 'var(--ctr)';
+    } else {
+      vsCell.textContent = '—';
+    }
+
+    row.appendChild(posCell);
+    row.appendChild(avgCell);
+    row.appendChild(rangeCell);
+    row.appendChild(vsCell);
+    table.appendChild(row);
+  }
+
+  var cards = document.getElementById('resultCards');
+  cards.innerHTML = '';
+  var yourBench = bench[Math.min(position - 1, 9)];
+  cards.appendChild(makeCard('ctr',   'Benchmark CTR (pos ' + position + ')', yourBench.toFixed(1) + '%', 'var(--ctr)'));
+  cards.appendChild(makeCard('blue',  'Low end',  (yourBench * 0.7).toFixed(1) + '%', 'var(--blue)'));
+  cards.appendChild(makeCard('green', 'High end', (yourBench * 1.35).toFixed(1) + '%', 'var(--green)'));
+
+  if (!isNaN(yourCtr)) {
+    var d = yourCtr - yourBench;
+    cards.appendChild(makeCard('purple', 'Your delta', (d >= 0 ? '+' : '') + d.toFixed(1) + '%', d >= 0 ? 'var(--green)' : 'var(--red)'));
+  }
+
+  showResults();
+}
+
+// ─── TRAFFIC ESTIMATOR ───
+function calcTraffic() {
+  var volume    = parseFloat(document.getElementById('searchVolume').value) || 0;
+  var position  = parseFloat(document.getElementById('trafficPosition').value) || 3;
+  var override  = parseFloat(document.getElementById('ctrOverride').value);
+  var bench     = CTR_BENCH.general;
+  var posIdx    = Math.min(Math.round(position) - 1, 9);
+  var ctr       = !isNaN(override) ? override : (bench[posIdx] || 2.5);
+  var traffic   = Math.round(volume * ctr / 100);
+
+  var p1Traffic = Math.round(volume * bench[0] / 100);
+  var p3Traffic = Math.round(volume * bench[2] / 100);
+  var p5Traffic = Math.round(volume * bench[4] / 100);
+
+  var cards = document.getElementById('resultCards');
+  cards.innerHTML = '';
+  cards.appendChild(makeCard('ctr',    'Est. Monthly Clicks',  traffic.toLocaleString(), 'var(--ctr)'));
+  cards.appendChild(makeCard('blue',   'CTR Used',             fmt(ctr) + '%', 'var(--blue)'));
+  cards.appendChild(makeCard('green',  'Traffic at Pos 1',     p1Traffic.toLocaleString(), 'var(--green)'));
+  cards.appendChild(makeCard('purple', 'Traffic at Pos 3',     p3Traffic.toLocaleString(), 'var(--purple)'));
+
+  // Benchmark table for traffic
+  var table = document.getElementById('benchTable');
+  table.innerHTML = '';
+  table.style.display = 'block';
+
+  var hRow = el('div', 'bt-row bt-head');
+  ['Position', 'Avg CTR', 'Est. Clicks', 'vs Current'].forEach(function(h) {
+    var c = el('div', 'bt-cell', h);
+    hRow.appendChild(c);
+  });
+  table.appendChild(hRow);
+
+  for (var i = 0; i < 10; i++) {
+    var pos = i + 1;
+    var avg = bench[i];
+    var est = Math.round(volume * avg / 100);
+    var isActive = pos === Math.round(position);
+
+    var row = el('div', 'bt-row' + (isActive ? ' bt-active' : ''));
+    var posCell = el('div', 'bt-cell', '#' + pos);
+    var avgCell = el('div', 'bt-cell');
+    var badge = el('span', 'ctr-badge ' + (avg >= 15 ? 'cb-high' : avg >= 7 ? 'cb-med' : 'cb-low'), avg.toFixed(1) + '%');
+    avgCell.appendChild(badge);
+
+    var estCell = el('div', 'bt-cell', est.toLocaleString() + '/mo');
+    var diffCell = el('div', 'bt-cell');
+    var diff = est - traffic;
+    if (isActive) {
+      diffCell.textContent = '\u2190 current';
+      diffCell.style.color = 'var(--ctr)';
+    } else {
+      var diffBadge = el('span', 'ctr-badge ' + (diff >= 0 ? 'cb-high' : 'cb-low'), (diff >= 0 ? '+' : '') + diff.toLocaleString());
+      diffCell.appendChild(diffBadge);
+    }
+
+    row.appendChild(posCell);
+    row.appendChild(avgCell);
+    row.appendChild(estCell);
+    row.appendChild(diffCell);
+    table.appendChild(row);
+  }
+
+  showResults();
+}
+
+function showResults() {
+  document.getElementById('resultsWrap').style.display = 'block';
+  document.getElementById('resultsWrap').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function runCalc() {
+  document.getElementById('ctrMeter').style.display = 'none';
+  document.getElementById('benchTable').style.display = 'none';
+  if (activeTab === 'ctr')     calcCtr();
+  else if (activeTab === 'bench')   calcBench();
+  else if (activeTab === 'traffic') calcTraffic();
+}
+
+function loadSample() {
+  if (activeTab === 'ctr') {
+    document.getElementById('clicks').value = '320';
+    document.getElementById('impressions').value = '8500';
+    document.getElementById('avgPosition').value = '4.2';
+  } else if (activeTab === 'bench') {
+    document.getElementById('benchPosition').value = '3';
+    document.getElementById('yourCtr').value = '7.2';
+    document.getElementById('contentType').value = 'general';
+  } else {
+    document.getElementById('searchVolume').value = '5000';
+    document.getElementById('trafficPosition').value = '4';
+    document.getElementById('ctrOverride').value = '';
+  }
+  runCalc();
+}
+
+function resetAll() {
+  ['clicks','impressions','avgPosition','yourCtr','searchVolume','trafficPosition','ctrOverride'].forEach(function(id) {
+    var el2 = document.getElementById(id);
+    if (el2) el2.value = '';
+  });
+  hideResults();
+  document.getElementById('ctrMeter').style.display = 'none';
+  document.getElementById('benchTable').style.display = 'none';
+}
+
+function toggleFaq(btn) {
+  btn.parentElement.classList.toggle('open');
+}
+</script>
 
 </body>
 </html>
